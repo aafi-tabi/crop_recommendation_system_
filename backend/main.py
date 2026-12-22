@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from routes.auth_routes import router as auth_router
+from backend.routes.auth_routes import router as auth_router
 from routes.recommendation_routes import router as recommendation_router
 from routes.expert_routes import router as expert_router
 from routes.admin_routes import router as admin_router
