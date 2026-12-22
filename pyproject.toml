@@ -1,3 +1,13 @@
+[project]
+name = "crop-recommendation-api"
+version = "1.0.0"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "python-multipart",
+    "pydantic",
+]
 
 [tool.vercel]
 entrypoint = "backend.main:app"
