@@ -1,10 +1,15 @@
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from backend.routes.auth_routes import router as auth_router
 from backend.routes.recommendation_routes import router as recommendation_router
 from backend.routes.expert_routes import router as expert_router
 from backend.routes.admin_routes import router as admin_router
-import os
+
 
 app = FastAPI(title="Crop Recommendation System")
 
