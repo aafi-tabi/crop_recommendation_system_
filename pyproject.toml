@@ -1,3 +1,4 @@
+
 [project]
 name = "crop-recommendation-api"
 version = "1.0.0"
@@ -7,6 +8,14 @@ dependencies = [
     "uvicorn",
     "python-multipart",
     "pydantic",
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "joblib",
+    "sqlalchemy",
+    "pyodbc",
+    "bcrypt",
+    "pyjwt",
 ]
 
 [tool.vercel]
