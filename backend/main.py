@@ -8,6 +8,10 @@ import os
 
 app = FastAPI(title="Crop Recommendation System")
 
+@app.get("/")
+def home():
+    return {"message": "Crop Recommendation API is running"}
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["http://localhost:5173", os.getenv("FRONTEND_URL", "")],
